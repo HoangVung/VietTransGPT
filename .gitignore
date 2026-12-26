@@ -9,3 +9,11 @@ local.properties
 .DS_Store
 .artifacts/
 hs_err_pid*.log
+
+# Local environment overrides
+.env
+.env.local
+.env.*.local
+.env.production
+.env.staging
+.env.development
